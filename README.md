@@ -1,6 +1,6 @@
 # Capstone 2: Business Analysis with Python
 
-Year Up United Data Analyst Training Academy, Week 8 Capstone.
+Year Up United Week 8 Capstone.
 
 **Analyst:** Saeed Johnson
 **Territories analyzed:** Maine (Erbayne Middleton) and Connecticut (Ellen Lemon)
